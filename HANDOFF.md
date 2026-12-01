@@ -1,0 +1,12 @@
+# Dalilak (دليلك الحكومي) handoff, 1 Dec 2026
+- Public repo (web app, Pages): https://github.com/ahmedsayed-sd-prices/sd-gov-guide  (root: index.html, sw.js, manifest.json, icon.svg, data.json; src/ = sources for rebuilds)
+- Live: https://ahmedsayed-sd-prices.github.io/sd-gov-guide/  (data.json fetched fresh on every open; toast when version is newer)
+- Content version: 2026.11.30.1 (data.json "version" + "updated" + "changelog"). Bump version and updated on any real content change.
+- Deploy: GitHub web editor on the project account (browser config-h, github signed in). Open .../new/main (or .../edit/main/<file>), form-input file name and --value-file for content, click "Commit changes...", then the dialog "Commit changes". Web upload form fails (commit ends on an error page). Verify with raw.githubusercontent.com and curl on the Pages URL.
+- index.html is generated: src/index.tpl.html + data.json via src/build.py (embeds data as offline fallback). Edit the template, run build.py, commit index.html and data.json.
+- APK: package sd.govguide, v1.0 (code 1), WebView of the live URL. Rebuild with src/build-apk.sh after setting up /tmp/apk tools from src/PRICES-KIT-BUILD-GUIDE.md. Signing key: private repo ahmedsayed-sd-prices/sd-gov-guide-private (keystore base64 + password file). It must sign every update (same alias govguide). Not in this public repo.
+- Shell (APK) changes need Ahmed's install approval; content changes do not.
+- Known: not tested on a real device. Cairo passport fee conflict (8,000/5,600 vs 5,700/2,900 EGP), minor age (Washington <18, Paris <17) shown in-app. Sudan-side steps are news-derived, marked provisional. 3 sources return 503/406 to scripts only (France embassy, two sudanindependent.com). Older Files page https://files.instinct.com/nhfphkmkj0f5 has stale fee text, superseded.
+- Planned: re-read source texts for changes each run; add birth/marriage certificate services only with official sources; retest update toast after next data change.
+- Icon PNG generation: PIL, rounded green square #0f5c4a, white shield, gold check #f2c14e (shape in icon.svg), sizes 48/72/96/144/192 into res/mipmap-{m,h,xh,xxh,xxxh}dpi/ic_launcher.png.
+- Schedule: 07:00/13:00/20:00 Africa/Khartoum, report to main: deployed/planned/unchanged/blocked.
