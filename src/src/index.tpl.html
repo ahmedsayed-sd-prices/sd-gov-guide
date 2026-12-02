@@ -93,6 +93,7 @@ const I={
  back:'<path d="M9 5l7 7-7 7"/>',
  warn:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+ phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
  refresh:'<path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v5h-5"/>'
 };
 const svg=(n,s=24,c='currentColor',sw=1.9)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]||''}</svg>`;
@@ -125,14 +126,14 @@ function topbar(){
   if(S.page==='detail'){const s=D.services.find(x=>x.id===S.sid);const sv=!!store.saved[S.sid];
     h=`<div class="row"><button class="iconbtn" id="back" aria-label="رجوع">${svg('back',22,'#fff',2.4)}</button><h1>${esc(s.title)}</h1><button class="star" id="sv" aria-pressed="${sv}" aria-label="حفظ الخدمة">${svg('star',22)}</button></div><div class="sub">آخر تحقق: ${ymd(s.verified)}</div>`;
   }else{
-    const ttl={home:'دليلك الحكومي',saved:'خدماتي',about:'عن الدليل'}[S.page];
+    const ttl={home:'دليلك الحكومي',saved:'خدماتي',about:'عن الدليل',ussd:'أكواد USSD والبنوك',safe:'حماية القروش'}[S.page];
     h=`<div class="row"><h1>${ttl}</h1><span class="pill ${online()?'':'off'}"><i></i>${online()?'متصل':'بدون نت'}</span></div><div class="sub">محتوى محدّث ${ymd(D.updated)}</div>`;
     if(S.page==='home')h+=`<div class="search">${svg('search',20)}<input id="q" type="search" placeholder="ابحث: جواز، رقم وطني، بنك..." value="${esc(S.q)}" aria-label="بحث"></div>`;
   }
   t.innerHTML=h;
 }
 function bar(){
-  const items=[['home','الخدمات','home'],['saved','خدماتي','star'],['about','عن الدليل','info']];
+  const items=[['home','الخدمات','home'],['ussd','USSD','phone'],['safe','حماية','shield'],['saved','خدماتي','star'],['about','عن الدليل','info']];
   $('bar').innerHTML=items.map(([k,l,i])=>`<button data-p="${k}" ${(S.page===k||(S.page==='detail'&&k==='home'))?'aria-current="page"':''}>${svg(i,24)}${l}</button>`).join('');
   $('bar').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{S.page=b.dataset.p;S.sid=null;render();scrollTo(0,0)});
 }
@@ -146,6 +147,8 @@ function home(){
    `<h2>${q?'نتائج البحث':'ماذا تريد أن تنجز؟'}</h2>`+(L.length?`<div class="grid">${L.map(tile).join('')}</div>`:'<div class="empty">ما في خدمة بهذا الاسم.</div>')+
    `<p class="hint" style="margin-top:16px">"مؤقت" يعني أن بعض الخطوات مأخوذة من خبر صحفي وليس من صفحة رسمية.</p>`;
   const qi=$('q');if(qi)qi.oninput=e=>{S.q=e.target.value;const p=e.target.selectionStart;home();const n=$('q');n.focus();try{n.setSelectionRange(p,p)}catch(_){}};
+  if(!q)$('main').insertAdjacentHTML('beforeend',`<h2>أدوات إضافية</h2><div class="grid"><button class="tile" data-e="ussd"><span class="dot o">رسمي</span><span class="ico">${svg('phone',26)}</span><b>أكواد USSD والبنوك</b><small>أرصدة، تحويلات، وأكواد من صفحات رسمية</small></button><button class="tile" data-e="safe"><span class="dot o">مصادر</span><span class="ico">${svg('shield',26)}</span><b>حماية القروش</b><small>الاحتيال في تطبيقات البنوك والمحافظ</small></button></div>`);
+  $('main').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{S.page=b.dataset.e;render();scrollTo(0,0)});
   $('main').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{S.page='detail';S.sid=b.dataset.s;S.o=0;S.c=0;S.tab='steps';render();scrollTo(0,0)});
 }
 function saved(){
@@ -183,9 +186,11 @@ function detail(){
   $('main').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;detail()});
   $('main').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const t=store.ticks[p.key]||{};t[b.dataset.d]=!t[b.dataset.d];store.ticks[p.key]=t;persist();detail()});
 }
+const EMB={ussd:'https://ahmedsayed-sd-prices.github.io/ussd/',safe:'https://ahmedsayed-sd-prices.github.io/hemayat-alqroosh/'};
+function embed(){$('main').style.padding='0';$('main').innerHTML=`<iframe src="${EMB[S.page]}" title="${S.page}" style="width:100%;height:calc(100dvh - 190px);min-height:420px;border:0;display:block;background:#fff"></iframe>`}
 function render(){
-  topbar();bar();
-  ({home,saved,about,detail})[S.page]();
+  topbar();bar();$('main').style.padding='';
+  ({home,saved,about,detail,ussd:embed,safe:embed})[S.page]();
   const b=$('back');if(b)b.onclick=()=>{S.page='home';S.sid=null;render();scrollTo(0,0)};
   const sv=$('sv');if(sv)sv.onclick=()=>{store.saved[S.sid]=!store.saved[S.sid];persist();render()};
 }
