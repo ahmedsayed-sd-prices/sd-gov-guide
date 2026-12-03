@@ -145,9 +145,10 @@ nav#bar button[aria-current=page]{color:var(--g);font-weight:700;background:var(
 <div id="toast" role="status"></div>
 <script>
 const FALLBACK={
- "version": "2026.12.03.5",
+ "version": "2026.12.03.6",
  "updated": "2026-12-03",
  "changelog": [
+  "المواقع الرسمية: رابط موثّق ولقطة شاشة لكل جهة في تبويب المكان، مع تحديد غير المؤكد والموقع المعطّل",
   "دمج أصلي: أكواد USSD وحماية القروش صارت صفحات داخل دليلك نفسه (بدون نافذة منفصلة)",
   "البطاقة الشخصية: أضفنا قائمة المستندات من خبر مجمع أم درمان (يناير 2026)",
   "زدنا مراكز موثقة في الشمالية وكسلا وسنار والنيل الأبيض والنيل الأزرق ومصنع الجوازات بمدني (يخدم 6 ولايات)",
@@ -1540,7 +1541,168 @@ const FALLBACK={
    "id": "westdarfur",
    "name": "غرب دارفور"
   }
- ]
+ ],
+ "sites": [
+  {
+   "id": "passports",
+   "entity": "الإدارة العامة للجوازات والهجرة",
+   "page": "بوابة الحجز الإلكتروني للجوازات",
+   "url": "https://queue.passports.gov.sd/",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول.",
+   "shot": "passports",
+   "at": [
+    [
+     "passport",
+     "sudan"
+    ],
+    [
+     "lost",
+     "sudan"
+    ]
+   ]
+  },
+  {
+   "id": "moi",
+   "entity": "وزارة الداخلية السودانية",
+   "page": "الصفحة الرئيسية للوزارة (لا توجد صفحة مؤكدة للسجل المدني أو البطاقة الشخصية)",
+   "url": "https://moi.gov.sd/",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول.",
+   "shot": "moi",
+   "at": [
+    [
+     "nid",
+     "sudan"
+    ],
+    [
+     "card",
+     "khartoum"
+    ]
+   ]
+  },
+  {
+   "id": "cairo-pass",
+   "entity": "سفارة السودان بالقاهرة",
+   "page": "معاملات الجوازات: تجديد وإصدار جواز السفر",
+   "url": "https://www.sudanembassyeg.gov.sd/services/passports/newpassport.php",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول. (الموقع الرسمي للسفارة تحت gov.sd).",
+   "shot": "cairo",
+   "at": [
+    [
+     "passport",
+     "cairo"
+    ]
+   ]
+  },
+  {
+   "id": "cairo-dir",
+   "entity": "سفارة السودان بالقاهرة",
+   "page": "دليل المعاملات القنصلية",
+   "url": "https://sudanembassyeg.gov.sd/services-dir.html",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول.",
+   "shot": "cairod",
+   "at": [
+    [
+     "lost",
+     "cairo"
+    ]
+   ]
+  },
+  {
+   "id": "riyadh",
+   "entity": "سفارة السودان في الرياض",
+   "page": "استخراج الجواز الإلكتروني",
+   "url": "http://sudanembassy.org.sa/ar/citizen-services/passports-and-immigrationm/issuing-new-epassport/",
+   "status": "unverified",
+   "how": "الصفحة تحمل اسم السفارة وشعار الدولة، لكن النطاق org.sa ليس نطاقاً حكومياً سودانياً ولم نجد رابطاً من موقع حكومي يؤكده. تأكد قبل إدخال أي بيانات.",
+   "shot": "riyadh",
+   "at": [
+    [
+     "passport",
+     "saudi"
+    ]
+   ]
+  },
+  {
+   "id": "wash",
+   "entity": "سفارة السودان في واشنطن",
+   "page": "صفحة الرقم الوطني",
+   "url": "https://sudanembassy.org/ar/%D8%A7%D9%84%D8%B1%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A/",
+   "status": "unverified",
+   "how": "الصفحة تحمل اسم السفارة، لكن النطاق sudanembassy.org ليس نطاقاً حكومياً سودانياً ولم نجد رابطاً من موقع حكومي يؤكده. تأكد قبل إدخال أي بيانات.",
+   "shot": "wash",
+   "at": [
+    [
+     "nid",
+     "usa"
+    ]
+   ]
+  },
+  {
+   "id": "paris",
+   "entity": "سفارة السودان في فرنسا",
+   "page": "صفحة الرقم الوطني",
+   "url": null,
+   "status": "down",
+   "how": "الموقع المعروف للسفارة (ambassade-du-soudan.fr) يعرض وقت الفحص رسالة \"الموقع معلّق\" من الاستضافة (OVHcloud). لا نضع رابطاً لا يعمل. تواصل مع السفارة بالهاتف أو البريد من مصدر آخر.",
+   "shot": null,
+   "at": [
+    [
+     "nid",
+     "france"
+    ]
+   ]
+  },
+  {
+   "id": "sudapass",
+   "entity": "الهيئة السودانية للأمن السيبراني / وزارة الاتصالات والتحول الرقمي",
+   "page": "موقع سوداباس الرسمي",
+   "url": "https://sudapass.gov.sd/",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول. ويطابق تطبيق Google Play الذي معرّفه sd.gov.sudapass.",
+   "shot": "sudapassgov",
+   "at": [
+    [
+     "sudapass",
+     "app"
+    ]
+   ]
+  },
+  {
+   "id": "sca",
+   "entity": "الهيئة السودانية للأمن السيبراني",
+   "page": "صفحة سوداباس في موقع الهيئة",
+   "url": "https://www.sca.gov.sd/ar/sudapass",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول.",
+   "shot": "sca",
+   "at": [
+    [
+     "sudapass",
+     "app"
+    ]
+   ]
+  },
+  {
+   "id": "cbos",
+   "entity": "بنك السودان المركزي",
+   "page": "تعميم تحديث بيانات عملاء المصارف",
+   "url": "https://cbos.gov.sd/ar/content/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81",
+   "status": "verified",
+   "how": "النطاق gov.sd (نطاق الحكومة السودانية)، والموقع يعرّف نفسه باسم الجهة، وفُتح وقت الفحص بدون صفحة دخول.",
+   "shot": "cbosc",
+   "at": [
+    [
+     "bank",
+     "cbos"
+    ]
+   ]
+  }
+ ],
+ "sites_checked": "2026-12-03"
 };
 const SRC_URL='data.json';
 const I={
@@ -1643,6 +1805,16 @@ function about(){
    `<h2>تحديثات المحتوى</h2><div class="card">${(D.changelog||[]).map(c=>`<p style="margin:0 0 6px">• ${esc(c)}</p>`).join('')}</div>`;
   $('chk').onclick=async()=>{toast('جاري الفحص...');const v=D.version;await loadData();toast(D.version!==v?'تم التحديث':'أنت على آخر نسخة')};
 }
+
+let SHOTS=null,shotsTried=false;
+function loadShots(){if(shotsTried)return;shotsTried=true;if(!window.fetch||!/^http/.test(location.protocol))return;fetch('shots.json?v='+encodeURIComponent(D.version)).then(r=>r.ok?r.json():null).then(j=>{if(j){SHOTS=j;if(S.page==='detail')detail()}}).catch(()=>{shotsTried=false})}
+function siteBlock(sid,oid){
+  const L=(D.sites||[]).filter(x=>x.at.some(a=>a[0]===sid&&a[1]===oid));if(!L.length)return '';loadShots();
+  const st={verified:['o','موقع حكومي موثّق'],unverified:['n','غير مؤكد'],down:['n','الموقع لا يعمل']};
+  return `<h2>الموقع الرسمي (تأكد إنك في المكان الصحيح)</h2>`+L.map(x=>{const b=st[x.status]||st.unverified;
+    const img=x.shot?(SHOTS&&SHOTS[x.shot]?`<img src="${SHOTS[x.shot]}" alt="لقطة شاشة لموقع ${esc(x.entity)}" style="width:100%;border-radius:12px;border:1px solid var(--line);display:block;margin:8px 0">`:`<div class="hint" style="padding:18px 0;text-align:center">${navigator.onLine?'جاري تحميل لقطة الموقع...':'لقطة الموقع تحتاج إنترنت'}</div>`):'';
+    const link=x.url?`<a class="open" href="${esc(x.url)}" target="_blank" rel="noopener" style="margin-top:6px"><bdi style="direction:ltr;word-break:break-all;font-size:12.5px">${esc(x.url.length>70?x.url.slice(0,67)+'...':x.url)}</bdi></a>`:`<div class="banner b-red">${svg('warn',22)}<div>لا يوجد رابط عامل لهذه الجهة الآن.</div></div>`;
+    return `<div class="card"><span class="badge ${b[0]}">${b[1]}</span><b style="display:block;margin-top:6px">${esc(x.entity)}</b><small class="hint">${esc(x.page)}</small>${img}${link}<p class="hint" style="margin:8px 0 0;font-size:13px">${esc(x.how)}${x.url?` (لقطة ${esc(D.sites_checked||'')})`:` (فحص ${esc(D.sites_checked||'')})`}</p></div>`}).join('')}
 function detail(){
   const s=D.services.find(x=>x.id===S.sid);if(!s){S.page='home';return render()}
   if(S.o>=s.offices.length)S.o=0;const o=s.offices[S.o];if(S.c>=o.cases.length)S.c=0;const cs=o.cases[S.c];const p=prog(s.id,o,cs);
@@ -1652,6 +1824,7 @@ function detail(){
   h+=o.warn?`<div class="banner b-amb">${svg('warn',22)}<div>${esc(o.warn)}</div></div>`:'';
   h+=`<div class="tabs" role="tablist">${[['place','المكان'],['steps','الخطوات'],['docs','المستندات'],['fees','الرسوم'],['src','المصادر']].map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${S.tab===k}">${l}</button>`).join('')}</div>`;
   if(S.tab==='place')h+=(o.places&&o.places.length?placesFor(o):`<div class="banner b-amb">${svg('warn',22)}<div>لم نوثّق عنوان هذا المكان من مصدر رسمي بعد. لا نضع عنواناً غير مؤكد.</div></div>`);
+  if(S.tab==='place')h+=siteBlock(s.id,o.id);
   if(S.tab==='steps')h+=`<div class="card">${o.steps.map((t,i)=>`<div class="step"><span class="n">${i+1}</span><p>${esc(t)}</p></div>`).join('')}</div>`;
   if(S.tab==='docs')h+=`<div class="hint">اختر حالتك</div><div class="seg">${o.cases.map((x,i)=>`<button class="chip" data-c="${i}" aria-pressed="${i==S.c}">${esc(x.label)}</button>`).join('')}</div><b>${p.d} من ${p.n} جاهزة</b><div class="prog"><i style="width:${Math.round(100*p.d/p.n)}%"></i></div>`+cs.docs.map((t,i)=>`<button class="doc ${p.t[i]?'on':''}" data-d="${i}" role="checkbox" aria-checked="${!!p.t[i]}"><span class="bx">${p.t[i]?svg('check',18,'#fff',3):''}</span><span>${esc(t)}</span></button>`).join('')+`<p class="hint">العلامات تتحفظ في هذا التلفون فقط.</p>`;
   if(S.tab==='fees')h+=`<div class="card">${o.facts.map(f=>`<div class="fact"><span>${esc(f[0])}</span><b><bdi>${esc(f[1])}</bdi></b></div>`).join('')}</div>`;
@@ -2215,4 +2388,4 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.
 loadData();
 </script>
 </body>
-</html>
+  </html>
