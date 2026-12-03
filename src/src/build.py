@@ -1,4 +1,5 @@
 import json
-d=open('data.json').read().replace('</','<\\/')
+def j(f): return open(f).read().replace('</','<\\/')
 t=open('index.tpl.html').read()
-open('index.html','w').write(t.replace('__DATA__',d))
+t=t.replace('__DATA__',j('data.json')).replace('__SAFE__',j('safe.json')).replace('__USSD__',j('ussd.json'))
+open('index.html','w').write(t)
