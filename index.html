@@ -69,6 +69,73 @@ nav#bar button[aria-current=page]{color:var(--g);font-weight:700;background:var(
 .empty{text-align:center;color:var(--ink2);padding:30px 10px}
 .star{background:rgba(255,255,255,.16);border:0;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;color:#fff}
 .star[aria-pressed=true]{background:#ffd166;color:#5a3c00}
+.sf .card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px;margin:0 0 12px}
+.sf .card h2{margin:0 0 6px;font-size:18px}
+.sf .card h3{margin:10px 0 4px;font-size:16px}
+.sf .sos{background:var(--r);color:#fff;border:0;border-radius:14px;padding:16px;width:100%;font:inherit;font-size:19px;font-weight:700;text-align:center;min-height:56px}
+.sf .tile{display:flex;gap:12px;align-items:center;width:100%;text-align:right;background:#fff;border:1px solid var(--ln);border-radius:14px;padding:13px;margin:0 0 10px;font:inherit;min-height:64px}
+.sf .tile i{font-style:normal;font-size:28px;width:44px;height:44px;border-radius:12px;background:var(--g2);display:flex;align-items:center;justify-content:center;flex:none}
+.sf .tile strong{display:block}
+.sf .tile span{font-size:14px;color:var(--mut)}
+.sf .pill{display:inline-block;border-radius:99px;padding:1px 10px;font-size:12.5px;font-weight:700;margin-inline-start:6px}
+.sf .p-off{background:var(--g2);color:var(--g)}
+.sf .p-news{background:var(--a2);color:var(--a)}
+.sf .p-own{background:#e8e8f6;color:#33307a}
+.sf .warn{background:var(--r2);border-inline-start:5px solid var(--r);border-radius:10px;padding:10px 12px;margin:8px 0}
+.sf .note{background:var(--a2);border-inline-start:5px solid #d9a21b;border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.sf .ok{background:var(--g2);border-inline-start:5px solid var(--g);border-radius:10px;padding:10px 12px;margin:8px 0}
+.sf ul,.sf ol{padding-inline-start:22px;margin:6px 0}
+.sf li{margin:5px 0}
+.sf a{color:var(--g);font-weight:600;word-break:break-all}
+.sf .call{display:flex;justify-content:center;align-items:center;gap:8px;text-align:center;background:var(--g);color:#fff;text-decoration:none;border-radius:12px;padding:13px;margin:8px 0;font-size:18px;direction:ltr;min-height:48px}
+.sf .back{border:0;background:none;color:var(--g);font:inherit;font-weight:700;padding:8px 0;min-height:44px}
+.sf label.q{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:12px;margin:0 0 8px;min-height:52px}
+.sf label.q input{width:24px;height:24px;flex:none;margin-top:4px;accent-color:var(--r)}
+.sf .chk{display:flex;gap:12px;align-items:flex-start;padding:10px 4px;border-bottom:1px solid var(--ln);min-height:48px}
+.sf .chk input{width:24px;height:24px;flex:none;margin-top:3px;accent-color:var(--g)}
+.sf .src li{font-size:14.5px}
+.sf small,.sf .sm{font-size:13.5px;color:var(--mut)}
+.sf .verdict{border-radius:14px;padding:14px;margin-top:10px;font-weight:600}
+.sf .v0{background:var(--g2)}
+.sf .v1{background:var(--a2)}
+.sf .v2{background:var(--r2)}
+.sf details{border:1px solid var(--ln);border-radius:12px;background:#fff;margin:0 0 8px;padding:2px 12px}
+.sf summary{padding:12px 0;font-weight:700;min-height:48px}
+.sf .dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px}
+.sf .ic{width:1.15em;height:1.15em;vertical-align:-.2em;flex:none}
+.sf .tile i .dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px}
+.sf .ic{width:26px;height:26px;color:var(--g)}
+.sf .ic{width:24px;height:24px;display:block;margin:0 auto}
+.sf h1 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px}
+.sf .ic{width:26px;height:26px;margin-inline-start:6px}
+.sf{--g2:#e7f3ec;--r:#b3261e;--r2:#fdecea;--a:#8a5a00;--a2:#fff4dc;--mut:#5b6560;--ln:#dfe5e2;font-size:17px}
+.sf .tile{min-height:64px;flex-direction:row;position:static;box-shadow:none}
+.sf .tile b{font-size:inherit}
+.sf .pill{white-space:normal}
+.sf ul.src{display:block;padding-inline-start:22px;border:0;gap:0}
+.sf .src li{display:list-item;border:0}
+.sf .card{margin:0 0 12px}
+.sf h2{margin:4px 2px 10px}
+.sf .card h2{margin:0 0 6px}
+.sf .seg{margin-bottom:8px}
+.us .item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.us .item:last-child{border:0}
+.us .tx{flex:1;min-width:0}
+.us .tx b{display:block;font-size:15px}
+.us .tx small{display:block;color:var(--ink2);font-size:12.5px}
+.us .code{direction:ltr;background:#eef4f2;border:1px solid var(--line);border-radius:8px;padding:3px 8px;font:13.5px ui-monospace,monospace;white-space:nowrap}
+.us .dial{display:inline-flex;align-items:center;gap:6px;background:var(--g);color:#fff;border-radius:10px;padding:4px 12px;margin:4px 0;text-decoration:none;font-size:14px}
+.us .dial svg{width:16px;height:16px}
+.us .us-s{display:block;font-size:11.5px;color:var(--ink2)}
+.us .us-s a{color:var(--g)}
+.us .note,.us .how,.us .contact{font-size:13.5px;border-radius:10px;padding:8px 10px;margin:8px 0}
+.us .note{background:var(--ambl)}.us .how{background:var(--gl)}.us .contact{color:var(--ink2);border-top:1px dashed var(--line);border-radius:0;padding-inline:0}
+.us .card h2{display:flex;align-items:center;gap:8px;font-size:17px;margin:0 0 4px}
+.us .card h2 svg{width:22px;height:22px;flex:none}
+.us ol.steps{padding-inline-start:22px}
+.us input[type=search]{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font:inherit;background:#fff;margin:0 0 10px}
+.us .urlx{direction:ltr;font-size:13px;word-break:break-all;display:block}
+
 </style>
 </head>
 <body>
@@ -78,9 +145,10 @@ nav#bar button[aria-current=page]{color:var(--g);font-weight:700;background:var(
 <div id="toast" role="status"></div>
 <script>
 const FALLBACK={
- "version": "2026.12.03.4",
+ "version": "2026.12.03.5",
  "updated": "2026-12-03",
  "changelog": [
+  "دمج أصلي: أكواد USSD وحماية القروش صارت صفحات داخل دليلك نفسه (بدون نافذة منفصلة)",
   "البطاقة الشخصية: أضفنا قائمة المستندات من خبر مجمع أم درمان (يناير 2026)",
   "زدنا مراكز موثقة في الشمالية وكسلا وسنار والنيل الأبيض والنيل الأزرق ومصنع الجوازات بمدني (يخدم 6 ولايات)",
   "اختيار الولاية (18 ولاية) وتصفية المراكز حسب ولايتك. أضفنا مراكز موثقة في الخرطوم والبحر الأحمر ونهر النيل والجزيرة وشمال كردفان، والباقي \"غير موثق بعد\"",
@@ -1595,11 +1663,550 @@ function detail(){
   $('main').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;detail()});
   $('main').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const t=store.ticks[p.key]||{};t[b.dataset.d]=!t[b.dataset.d];store.ticks[p.key]=t;persist();detail()});
 }
-const EMB={ussd:'https://ahmedsayed-sd-prices.github.io/ussd/',safe:'https://ahmedsayed-sd-prices.github.io/hemayat-alqroosh/'};
-function embed(){$('main').style.padding='0';$('main').innerHTML=`<iframe src="${EMB[S.page]}" title="${S.page}" style="width:100%;height:calc(100dvh - 190px);min-height:420px;border:0;display:block;background:#fff"></iframe>`}
+var SF=(function(){var ROOT=null,SAFEFB={
+ "SRC": {
+  "bok25": {
+   "t": "بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي",
+   "d": "12 أبريل 2025",
+   "u": "https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud",
+   "k": "off"
+  },
+  "bok26": {
+   "t": "بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات",
+   "d": "5 يناير 2025",
+   "u": "https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention",
+   "k": "off"
+  },
+  "bokcc": {
+   "t": "بنك الخرطوم: مركز اتصال مباشر (1913 وواتساب)",
+   "d": "31 ديسمبر 2024",
+   "u": "https://bankofkhartoum.com/sudan/news-detail/-mubashir-customer-support-center-here-to-help-all-week",
+   "k": "off"
+  },
+  "acct": {
+   "t": "بنك الخرطوم: صفحة حساب بنكك (الإبلاغ عن تحويل خاطئ)",
+   "d": "بدون تاريخ على الصفحة",
+   "u": "https://bankofkhartoum.com/sudan/digital/bankak/bankak-account",
+   "k": "off"
+  },
+  "dab": {
+   "t": "راديو دبنقا: تجار يقولون إن ملايين اختفت بعد اختراق تطبيق بنكك",
+   "d": "12 نوفمبر 2026",
+   "u": "https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app",
+   "k": "news"
+  },
+  "undp": {
+   "t": "UNDP السودان: الحاجة لمهارات التمويل الرقمي",
+   "d": "5 نوفمبر 2026",
+   "u": "https://www.undp.org/sudan/press-releases/digital-finance-skills-urgently-needed-keep-economic-transactions-going-and-protect-individual-incomes-during-sudans-war-undp",
+   "k": "off"
+  },
+  "sind": {
+   "t": "السودان المستقل (الزاوية نت): بنك الخرطوم يحذر من حسابات تيك توك مزيفة",
+   "d": "26 نوفمبر 2026",
+   "u": "https://www.sudanindependent.com/news/economic/2026/11/26/%D8%A8%D8%B9%D8%AF-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88",
+   "k": "news"
+  },
+  "stoday": {
+   "t": "السودان اليوم: تنبيه من بنك الخرطوم بشأن تحديث بيانات الحساب",
+   "d": "24 نوفمبر 2026",
+   "u": "https://alsudantoday.com/business/economic-news/570193",
+   "k": "news"
+  },
+  "omder": {
+   "t": "أمدر تايمز: نص تنبيه بنك الخرطوم عن حسابات تيك توك المزيفة",
+   "d": "29 نوفمبر 2026",
+   "u": "https://omdertimes.com/?p=175406",
+   "k": "news"
+  },
+  "sday2": {
+   "t": "السودان اليوم: رابط تحديث البيانات للمغتربين وتحذير من الروابط غير المعتمدة",
+   "d": "30 نوفمبر 2026",
+   "u": "https://alsudantoday.com/business/economic-news/572259",
+   "k": "news"
+  },
+  "essada": {
+   "t": "صحيفة الصدى: محتالون ينتحلون جهة رسمية ويطلبون صورة الهوية (حالة من موريتانيا)",
+   "d": "29 نوفمبر 2026",
+   "u": "https://essada.info/157673",
+   "k": "news"
+  }
+ },
+ "TOPICS": {
+  "transfer": {
+   "ic": "msg",
+   "t": "إشعار تحويل مزيّف",
+   "s": "وصلتك رسالة أو صورة إنو التحويل تم",
+   "b": "<div class=\"warn\"><b>القاعدة:<\/b> الرسالة أو صورة الإشعار ما دليل إنو القروش وصلت. الدليل الوحيد هو الرصيد وسجل المعاملات داخل تطبيق البنك نفسه.<\/div><h3>كيف يحصل الاحتيال<\/h3><ul><li>زول يشتري منك ويوريك صورة إشعار تحويل أو رسالة شكلها شكل رسالة البنك، والقروش ما دخلت.<\/li><li>يقول لك \"حولت غلط\" ويطلب منك ترجع القروش قبل ما تتأكد.<\/li><\/ul><h3>اعمل شنو<\/h3><ol><li>افتح تطبيق البنك بنفسك (ما من رابط) وشوف سجل المعاملات.<\/li><li>سلّم البضاعة أو رجّع أي مبلغ بس بعد ما تشوف التحويل في سجلك.<\/li><li>لو التطبيق ما بفتح أو شبكتك ضعيفة، اتصل بالبنك أو استنى. الاستعجال علامة خطر.<\/li><li>لو التحويل الخاطئ حقيقي وظهر في حسابك، رجّعه عن طريق خيار التطبيق الرسمي ما عن طريق رابط أرسله ليك الزول.<\/li><\/ol><div class=\"note\">للتاجر: صورة الإشعار ممكن تتزوّر بسهولة. اتعود تتأكد من الرصيد قبل التسليم، حتى لو الزبون معروف. <small>(نصيحة منّا، ما من مصدر رسمي)<\/small><\/div><h3>تحويل خاطئ حقيقي من حسابك<\/h3><p>بنك الخرطوم بيقول إنك تقدر تبلّغ من التطبيق: سجل المعاملات، اختار التحويل، اختار \"الإبلاغ عن تحويل خاطئ\". المستلم بيجيه إشعار فيه خيار إرجاع المبلغ. <small>(الخطوات من صفحة البنك، والواجهة ممكن تتغير)<\/small><\/p><h3>المصادر<\/h3><ul class=\"src\"><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/digital/bankak/bankak-account\">بنك الخرطوم: صفحة حساب بنكك (الإبلاغ عن تحويل خاطئ)<\/a> <small>(بدون تاريخ على الصفحة)<\/small><\/li><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي<\/a> <small>(12 أبريل 2025)<\/small><\/li><\/ul>"
+  },
+  "link": {
+   "ic": "link",
+   "t": "روابط تحديث البيانات",
+   "s": "صفحات تيك توك وفيسبوك ورسائل تطلب تحديث الحساب",
+   "b": "<div class=\"warn\"><b>القاعدة:<\/b> ما تدخل بيانات حسابك أو الرقم السري أو OTP في رابط وصلك في رسالة أو من حساب ما بتعرفو. الرمز اللي يطلبو تطبيق البنك الرسمي وإنت فاتحو بنفسك شيء تاني.<\/div><h3>وين الخطر<\/h3><ul><li>بنك الخرطوم نبّه على الروابط والرسائل المشبوهة وطلب التعامل بس عبر قنواته الرسمية: الفروع، مركز مباشر، وواتساب البنك.<\/li><li>أي صفحة أو حساب بيعرض \"تحديث بيانات\" أو \"جائزة\" وبيطلب بياناتك السرية مشبوه.<\/li><\/ul><div class=\"note\"><b>تحذير جديد (خبر صحفي، مؤقت):<\/b> عدة مواقع إخبارية (24 إلى 30 نوفمبر 2026، منها أمدر تايمز اللي نشرت نص التنبيه) نقلت إنو بنك الخرطوم حذّر من صفحات وحسابات تيك توك مزيفة وروابط ورسائل بتعرض \"تحديث بيانات\". حسب النص المنشور، الرابط الصحيح لتحديث البيانات بكون في صفحة البنك الرسمية الموثقة على فيسبوك، وتطبيق بنكك. وفي خبر 30 نوفمبر إنو البنك فتح خدمة تحديث البيانات للمقيمين خارج السودان بنفس الطريقة. وحسب الأخبار، البنك ما بطلب OTP أو كلمة المرور أو أسئلة الأمان في التحديث. ما لقينا البيان الأصلي على موقع البنك، فاتأكد من صفحته الموثقة أو الفرع قبل ما تدخل أي بيانات.<\/div><h3>اعمل شنو<\/h3><ol><li>ما تضغط على روابط من زول ما بتعرفه، حتى لو قال إنو من البنك.<\/li><li>لو داير تحدّث بياناتك، اسأل في الفرع أو اتصل بمركز مباشر على رقمو الرسمي، وما تستعمل رابط وصلك.<\/li><li>لو دخلت بياناتك في رابط مشبوه، اعتبرها مكشوفة: غيّر الرقم السري فورا واتصل بالبنك (شوف \"لو حصل ليك احتيال\").<\/li><\/ol><h3>المصادر<\/h3><ul class=\"src\"><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention\">بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات<\/a> <small>(5 يناير 2025)<\/small><\/li><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي<\/a> <small>(12 أبريل 2025)<\/small><\/li><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://www.sudanindependent.com/news/economic/2026/11/26/%D8%A8%D8%B9%D8%AF-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88\">السودان المستقل (الزاوية نت): بنك الخرطوم يحذر من حسابات تيك توك مزيفة<\/a> <small>(26 نوفمبر 2026)<\/small><\/li><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://alsudantoday.com/business/economic-news/570193\">السودان اليوم: تنبيه من بنك الخرطوم بشأن تحديث بيانات الحساب<\/a> <small>(24 نوفمبر 2026)<\/small><\/li><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://omdertimes.com/?p=175406\">أمدر تايمز: نص تنبيه بنك الخرطوم عن حسابات تيك توك المزيفة<\/a> <small>(29 نوفمبر 2026)<\/small><\/li><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://alsudantoday.com/business/economic-news/572259\">السودان اليوم: رابط تحديث البيانات للمغتربين وتحذير من الروابط غير المعتمدة<\/a> <small>(30 نوفمبر 2026)<\/small><\/li><\/ul>"
+  },
+  "call": {
+   "ic": "phone",
+   "t": "اتصال من \"موظف البنك\"",
+   "s": "زول يتصل ويقول إنو من البنك",
+   "b": "<div class=\"warn\"><b>القاعدة:<\/b> ما تقول الرقم السري أو OTP أو كلمة السر لزول بالهاتف أو الرسائل. بنك الخرطوم قال إنو ما بطلب البيانات دي عبر قنوات غير موثوقة.<\/div><ul><li>المحتالون ممكن يتصلوا وينتحلوا صفة موظف البنك. البنك حدد قنوات رسمية للتعامل معاه، وما بتعامل عن طريق غيرها.<\/li><li>أي مكالمة بتخوّفك (\"حسابك حيتقفل\") أو بتغريك (\"كسبت جائزة\") وبتطلب بيانات هي محاولة احتيال.<\/li><\/ul><h3>اعمل شنو<\/h3><ol><li>اقفل الخط.<\/li><li>اتصل إنت بالبنك على الرقم الرسمي المعلن (شوف الأرقام تحت).<\/li><li>ما تعتمد على رقم المتصل، لأنو ممكن يتزوّر.<\/li><\/ol><div class=\"note\"><b>أسلوب تاني:<\/b> زول يتصل ويقول إنو من جهة رسمية ومعاه \"مبلغ مستحق\" ليك، ويطلب صورة بطاقة الهوية. بعدين يستعمل البيانات يغيّر الرقم السري ويسحب الرصيد. دا حصل في موريتانيا حسب صحيفة الصدى (29 نوفمبر 2026)، والأسلوب ممكن يتكرر في أي مكان. ما تبعت صورة الهوية أو أي بيانات لزول اتصل بيك، حتى لو وعدك بقروش.<\/div><h3>قنوات بنك الخرطوم الرسمية (من موقع البنك)<\/h3><ul><li>مركز \"مباشر\": 1913 داخل السودان، و+249187040600 من الخارج<\/li><li>واتساب: +249116001913<\/li><li>الفروع<\/li><\/ul><div class=\"note\">الأرقام دي لبنك الخرطوم بس. لو بنكك غير ذلك، خذ الرقم من موقع بنكك الرسمي أو من الفرع. ما ضفنا أرقام بنوك تانية لأنو ما اتحققنا منها.<\/div><h3>المصادر<\/h3><ul class=\"src\"><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention\">بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات<\/a> <small>(5 يناير 2025)<\/small><\/li><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/-mubashir-customer-support-center-here-to-help-all-week\">بنك الخرطوم: مركز اتصال مباشر (1913 وواتساب)<\/a> <small>(31 ديسمبر 2024)<\/small><\/li><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي<\/a> <small>(12 أبريل 2025)<\/small><\/li><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://essada.info/157673\">صحيفة الصدى: محتالون ينتحلون جهة رسمية ويطلبون صورة الهوية (حالة من موريتانيا)<\/a> <small>(29 نوفمبر 2026)<\/small><\/li><\/ul>"
+  },
+  "app": {
+   "ic": "app",
+   "t": "تطبيقات وروابط تنزيل مزيّفة",
+   "s": "تنزيل بنكك أو تطبيق من خارج المتجر",
+   "b": "<ul><li>نزّل تطبيق البنك من المتجر الرسمي (قوقل بلاي أو آب ستور) فقط. هذا ما أوصى به البنك.<\/li><li>ما تنزّل ملف APK يوصلك على واتساب أو تيليجرام وتقول إنو \"بنكك الجديد\".<\/li><li>الروابط المختصرة والرسائل \"حدّث التطبيق الآن\" مشبوهة.<\/li><\/ul><div class=\"note\">دليل \"حماية القروش\" دا ما من المتجر الرسمي. ما بطلب أي بيانات منك ولا بيحتاج صلاحيات، لكن ما تعتمد عليه كمصدر رسمي للبنك. القرار النهائي دايما من صفحات بنكك الرسمية.<\/div><h3>المصادر<\/h3><ul class=\"src\"><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention\">بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات<\/a> <small>(5 يناير 2025)<\/small><\/li><li><span class=\"pill p-off\">جهة رسمية<\/span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي<\/a> <small>(12 أبريل 2025)<\/small><\/li><\/ul>"
+  },
+  "hack": {
+   "ic": "warn",
+   "t": "قروش اختفت بدون ما أعمل حاجة",
+   "s": "حالات بلّغ عنها تجار",
+   "b": "<p>راديو دبنقا (12 نوفمبر 2026) نقل عن أكثر من 50 تاجر وعميل في غرب كردفان إنو ملايين الجنيهات اختفت من حساباتهم في بنك الخرطوم. بعضهم قال إنو ما فتح أي رابط ولا وصلته رسائل. بنك الخرطوم لسه ما رد على دبنقا حسب الخبر.<\/p><div class=\"note\"><b>الحقيقة بدون تهويل:<\/b> الخبر شهادات متضررين، ما تحقيق مثبت، والبنك رأيه إنو السبب غالبا روابط احتيال. ما بنعرف السبب الفعلي، ودليلنا ما بيضمن إنو الحماية كاملة.<\/div><h3>اللي في إيدك<\/h3><ul><li>راجع سجل معاملاتك كل يوم أو كل ما تستعمل التطبيق، خاصة لو عندك مبالغ كبيرة.<\/li><li>ما تخلّي مبالغ كبيرة في الحساب أكثر من الحاجة، لو ممكن (نصيحة منّا).<\/li><li>لو لقيت معاملة ما عملتها، اتصرف فورا حسب \"لو حصل ليك احتيال\".<\/li><\/ul><h3>المصادر<\/h3><ul class=\"src\"><li><span class=\"pill p-news\">خبر صحفي<\/span><a href=\"https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app\">راديو دبنقا: تجار يقولون إن ملايين اختفت بعد اختراق تطبيق بنكك<\/a> <small>(12 نوفمبر 2026)<\/small><\/li><\/ul>"
+  }
+ },
+ "PROTECT": [
+  [
+   "ما تقول الرقم السري ولا OTP ولا كلمة السر لأي زول، حتى لو قال إنو من البنك. رمز تطبيق البنك الرسمي تكتبو إنت بس لما تفتح التطبيق بنفسك.",
+   "bok25"
+  ],
+  [
+   "استعمل رقم سري ما سهل (ما تاريخ ميلادك أو 1234) وما تستعمله في أماكن تانية.",
+   "own"
+  ],
+  [
+   "نزّل التطبيق من المتجر الرسمي فقط.",
+   "bok26"
+  ],
+  [
+   "اتواصل مع البنك بس عبر قنواته الرسمية المعلنة.",
+   "bok26"
+  ],
+  [
+   "ما تضغط على روابط مجهولة، حتى لو جاتك من صديق (حسابه ممكن يكون مخترق).",
+   "bok25"
+  ],
+  [
+   "راجع سجل المعاملات بانتظام وبلّغ فورا عن أي معاملة ما بتعرفها.",
+   "bok25"
+  ],
+  [
+   "لا تدي تلفونك المفتوح لزول، وفعّل قفل الشاشة.",
+   "own"
+  ],
+  [
+   "ما تصوّر شاشة فيها رصيدك أو رمز وتبعتها لزول.",
+   "own"
+  ],
+  [
+   "لو شاركت بياناتك بالغلط، غيّر الرقم السري فورا واتصل بالبنك.",
+   "own"
+  ],
+  [
+   "ما ترسل صورة بطاقة الهوية أو بيانات التسجيل لزول اتصل بيك ووعدك بقروش أو مساعدة.",
+   "news"
+  ]
+ ],
+ "STEPS": [
+  "اتصل بالبنك فورا عبر الرقم الرسمي وبلّغ إنك ضحية احتيال، وأطلب إيقاف الحساب أو التطبيق مؤقتا لو ممكن. قل ليهم رقم الحساب ووقت المعاملة والمبلغ ورقم الحساب المستلم.",
+  "غيّر الرقم السري لحسابك، وأي حساب تاني بتستعمل فيه نفس الرقم.",
+  "احتفظ بالأدلة: لقطات شاشة للمعاملات والرسائل والروابط وأرقام المتصلين وأسماء الحسابات. ما تمسح المحادثة.",
+  "لو التحويل لحساب شخص تاني، اطلب من البنك يبلّغ المستلم أو يجمّد المبلغ (ما في ضمان إنو يحصل، دبنقا نقلت شكاوى من تأخر البنك في تجميد المبالغ).",
+  "بلّغ نيابة الجرائم المعلوماتية: متضررون ذكروا لدبنقا إنهم قدموا شكاوى هناك بعد نصيحة. اسأل عن أقرب مكتب بلاغات في مدينتك.",
+  "اكتب ليك سجل: وقت الاتصال بالبنك واسم الموظف ورقم البلاغ لو اتعطاك.",
+  "حذّر أهلك وجيرانك لو الاحتيال جاء عن طريق صفحة أو رقم معين."
+ ],
+ "QS": [
+  [
+   "الرسالة أو المتصل مستعجل ويقول \"الآن أو حيتقفل حسابك\"",
+   2
+  ],
+  [
+   "طلبوا مني الرقم السري أو OTP أو كلمة السر",
+   3
+  ],
+  [
+   "وصلني رابط \"تحديث بيانات\" أو \"جائزة\"",
+   2
+  ],
+  [
+   "الزول بيوريني صورة تحويل لكن ما شفت القروش في سجل التطبيق",
+   3
+  ],
+  [
+   "طلب مني أحوّل قروش أو أرجّع مبلغ \"حولو بالغلط\" قبل ما أتأكد",
+   2
+  ],
+  [
+   "الحساب أو الصفحة ما موثقة أو جديدة أو الاسم فيه حروف غريبة",
+   1
+  ],
+  [
+   "طلب مني أنزّل تطبيق من خارج المتجر",
+   2
+  ],
+  [
+   "الرقم المتصل غير معروف أو بيقول إنو من البنك",
+   1
+  ],
+  [
+   "طلب مني صورة بطاقة الهوية أو بيانات التسجيل عشان \"يحوّل لي مبلغ\"",
+   2
+  ]
+ ],
+ "CHECKED": "1 ديسمبر 2026",
+ "BOKCALL": "+249187040600",
+ "version": 3
+}
+,CHECKED,BOKCALL,SRC,TOPICS,PROTECT,STEPS,QS;
+var IC={
+shield:'<path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+msg:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+app:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+warn:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
+list:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',
+lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>',
+sos:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16v.5"/>'
+};
+function I(n,c){return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="'+(c||'currentColor')+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[n]+'</svg>'}
+var KL={off:["جهة رسمية","p-off"],news:["خبر صحفي","p-news"],own:["نصيحة منّا","p-own"]};
+function pill(k){return '<span class="pill '+KL[k][1]+'">'+KL[k][0]+'</span>'}
+function srcList(ids){return '<h3>المصادر</h3><ul class="src">'+ids.map(function(i){var s=SRC[i];return '<li>'+pill(s.k)+'<a href="'+s.u+'">'+s.t+'</a> <small>('+s.d+')</small></li>'}).join('')+'</ul>'}
+
+function applyData(d){if(!d||typeof d!=="object")return false;if(d.SRC)SRC=d.SRC;if(d.TOPICS)TOPICS=d.TOPICS;if(d.PROTECT)PROTECT=d.PROTECT;if(d.STEPS)STEPS=d.STEPS;if(d.QS)QS=d.QS;if(d.CHECKED)CHECKED=d.CHECKED;if(d.BOKCALL)BOKCALL=d.BOKCALL;return true}
+applyData(SAFEFB);
+var state={tab:"home",topic:null,qa:{}};
+var VER=SAFEFB.version,REMOTE="https://ahmedsayed-sd-prices.github.io/hemayat-alqroosh/",SEEN="";
+function okData(d){return d&&typeof d.version==="number"&&d.TOPICS&&d.SRC&&Array.isArray(d.PROTECT)&&Array.isArray(d.STEPS)&&Array.isArray(d.QS)}
+function banner(m){var e=document.getElementById("upd");if(!e){e=document.createElement("div");e.id="upd";e.className="note";e.style.margin="0 0 12px";ROOT.prepend(e)}e.textContent=m}
+var UPDMSG="";
+function loadSaved(){try{var s=JSON.parse(localStorage.getItem("sp_content")||"null");if(okData(s)&&s.version>VER){applyData(s);VER=s.version;UPDMSG="المحتوى محدّث (نسخة "+s.version+")"}}catch(e){}}
+function checkUpdate(){if(!REMOTE||REMOTE.indexOf("__")===0||!window.fetch)return;var ac=window.AbortController?new AbortController():null;var t=setTimeout(function(){ac&&ac.abort()},8000);
+ fetch(REMOTE+"content.json?_="+Date.now(),{cache:"no-store",signal:ac?ac.signal:undefined}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){clearTimeout(t);if(okData(d)&&d.version>VER){applyData(d);VER=d.version;try{localStorage.setItem("sp_content",JSON.stringify(d))}catch(e){}UPDMSG="تم تحديث المحتوى (نسخة "+d.version+")";render()}else{UPDMSG=UPDMSG||"المحتوى حديث (نسخة "+VER+")";render()}}).catch(function(){clearTimeout(t)})}
+
+try{state.chk=JSON.parse(localStorage.getItem("sp_chk")||"{}")}catch(e){state.chk={}}
+var NAV=[["home","home","الرئيسية"],["scam","list","أنواع الاحتيال"],["prot","lock","حماية حسابي"],["quiz","search","فحص رسالة"],["help","sos","حصل ليا"]];
+function navh(){return '<div class="seg">'+NAV.map(function(n){return '<button class="chip" data-t="'+n[0]+'" aria-pressed="'+(state.tab===n[0])+'">'+I(n[1])+' '+n[2]+'</button>'}).join('')+'</div>'}
+function go(t,topic){state.tab=t;state.topic=topic||null;render();window.scrollTo(0,0)}
+function render(){if(!ROOT||!ROOT.isConnected)return;var h="";
+ if(state.tab==="home")h=home();else if(state.tab==="scam")h=state.topic?topic():scam();
+ else if(state.tab==="prot")h=prot();else if(state.tab==="quiz")h=quiz();else if(state.tab==="help")h=help();
+ ROOT.innerHTML=navh()+(UPDMSG&&state.tab==="home"&&!state.topic?'<div class="note" style="margin:0 0 12px">'+UPDMSG+' • آخر تحقق '+CHECKED+'</div>':'')+h;}
+function home(){return '<button class="sos" data-go="help">'+I("sos","#fff")+' تعرضت لاحتيال الآن؟ اضغط هنا</button><div style="height:12px"></div>'+
+ '<div class="card"><h2>القاعدة الذهبية</h2><div class="ok">ما تقول الرقم السري أو رمز التحقق (OTP) لأي زول، ولا تكتبو في رابط وصلك. الرمز اللي بطلبو تطبيق البنك الرسمي وإنت فاتحو بنفسك وإنت اللي بديت العملية دا طبيعي. المحتال هو اللي بيطلب منك الرمز في مكالمة أو رسالة. وصورة الإشعار ما دليل إنو القروش وصلت، الدليل هو سجل معاملاتك في التطبيق.</div></div>'+
+ '<h3 style="margin:14px 2px 8px">اختار موضوع</h3>'+
+ ['transfer','link','call','app','hack'].map(function(k){var t=TOPICS[k];return '<button class="tile" data-go="scam" data-topic="'+k+'"><i>'+I(t.ic)+'</i><div><strong>'+t.t+'</strong><span>'+t.s+'</span></div></button>'}).join('')+
+ '<button class="tile" data-go="quiz"><i>'+I("search")+'</i><div><strong>افحص رسالة أو مكالمة</strong><span>أسئلة سريعة تعطيك مستوى الحذر</span></div></button>'+
+ '<div class="note">الدليل دا نصائح عامة من مصادر مذكورة تحت كل موضوع، آخر تحقق '+CHECKED+'. ما بيجمع بياناتك ولا بيطلب إنترنت ولا حساب. ما بيقدر يقول لك بالتأكيد إنو رسالة احتيال ولا لا.</div>'+
+ '<div class="card"><h3>مصادر الدليل</h3><ul class="src">'+Object.keys(SRC).map(function(i){var s=SRC[i];return '<li>'+pill(s.k)+'<a href="'+s.u+'">'+s.t+'</a> <small>('+s.d+')</small></li>'}).join('')+'</ul><small>الروابط محتاجة نت. المحتوى نفسه محفوظ داخل التطبيق.</small></div>'}
+function scam(){return '<h2 style="margin:4px 2px 10px">أنواع الاحتيال</h2>'+['transfer','link','call','app','hack'].map(function(k){var t=TOPICS[k];return '<button class="tile" data-go="scam" data-topic="'+k+'"><i>'+I(t.ic)+'</i><div><strong>'+t.t+'</strong><span>'+t.s+'</span></div></button>'}).join('')}
+function topic(){var t=TOPICS[state.topic];return '<button class="back" data-go="scam">‹ رجوع</button><div class="card"><h2>'+I(t.ic)+' '+t.t+'</h2>'+t.b+'</div>'}
+function prot(){var done=0;PROTECT.forEach(function(p,i){if(state.chk["p"+i])done++});
+ return '<h2 style="margin:4px 2px 4px">حماية حسابي</h2><p class="sm" style="margin:0 2px 10px">علّم على اللي عملتو. العلامات محفوظة في تلفونك بس. ('+done+' من '+PROTECT.length+')</p><div class="card" style="padding:4px 14px">'+
+ PROTECT.map(function(p,i){return '<label class="chk"><input type="checkbox" data-c="p'+i+'"'+(state.chk["p"+i]?" checked":"")+'><span>'+p[0]+' '+pill(p[1])+'</span></label>'}).join('')+'</div>'+
+ '<div class="note">النصايح اللي معلّمة "نصيحة منّا" هي من فهمنا للحماية العامة، ما من مصدر رسمي. باقي النصايح من بنك الخرطوم.</div>'+srcList(["bok25","bok26","undp"])}
+function quiz(){var h='<h2 style="margin:4px 2px 4px">فحص رسالة أو مكالمة</h2><p class="sm" style="margin:0 2px 10px">علّم على اللي ينطبق. دا مؤشر بس وما بحل محل تحققك من البنك.</p>';
+ h+=QS.map(function(q,i){return '<label class="q"><input type="checkbox" data-q="'+i+'"'+(state.qa[i]?" checked":"")+'><span>'+q[0]+'</span></label>'}).join('');
+ var s=0,n=0;QS.forEach(function(q,i){if(state.qa[i]){s+=q[1];n++}});
+ var v;if(n===0)v='<div class="verdict v0">علّم على أي علامة تنطبق على الحالة.</div>';
+ else if(s>=3)v='<div class="verdict v2"><span class="dot" style="background:#b3261e"></span> علامات خطر واضحة. ما تدخل بيانات ولا تحوّل قروش. قفل الخط أو تجاهل الرابط وتحقق من البنك بنفسك. لو سلّمت بياناتك، اذهب لقسم "حصل ليا".</div>';
+ else v='<div class="verdict v1"><span class="dot" style="background:#d9a21b"></span> في علامة مشبوهة. ما تتصرف الآن. تحقق من التطبيق أو اتصل بالبنك على رقمه الرسمي.</div>';
+ return h+v+'<div class="note">غياب العلامات ما بيعني إنو الرسالة سليمة. التحقق من التطبيق مباشرة هو الأساس.</div>'}
+function help(){return '<h2 style="margin:4px 2px 8px">لو حصل ليك احتيال</h2><div class="warn">تصرف بسرعة. كل دقيقة ممكن تهم. ما تلوم نفسك.</div>'+
+ '<div class="card"><h3>اتصل بالبنك (بنك الخرطوم)</h3><a class="call" href="tel:'+BOKCALL+'">'+I("phone","#fff")+' '+BOKCALL+'</a><a class="call" href="tel:1913">'+I("phone","#fff")+' 1913 (مباشر)</a><small>الأرقام من صفحات بنك الخرطوم الرسمية (آخر نشر 2024 و2025). ممكن تتغير. لو بنكك مختلف، اتصل بالرقم الرسمي لبنكك من موقعه أو فرعه.</small></div>'+
+ '<div class="card"><h3>الخطوات</h3><ol>'+STEPS.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol></div>'+
+ '<div class="note"><b>صراحة:</b> ما نقدر نضمن استرجاع القروش. بعض المتضررين قالوا لدبنقا إن البلاغات ما تقدمت. الغرض من الخطوات تقليل الضرر وتوثيق الحالة. ما ضفنا أرقام جهات حكومية ما اتحققنا منها.</div>'+
+ '<div class="card"><h3>لا تعمل</h3><ul><li>لا ترسل قروش لزول يوعدك باسترجاع المبلغ أو "فتح الحساب" مقابل رسوم.</li><li>لا تشارك بياناتك مع زول بيتصل بك بعد الاحتيال ويقول إنو من "جهة استرجاع".</li></ul></div>'+srcList(["bok26","bokcc","bok25","dab"])}
+function attach(){ROOT.addEventListener("click",function(e){var t=e.target.closest("[data-t],[data-go]");if(!t)return;if(t.dataset.t)go(t.dataset.t);else go(t.dataset.go,t.dataset.topic)});
+ROOT.addEventListener("change",function(e){var c=e.target;if(c.dataset.c){state.chk[c.dataset.c]=c.checked;try{localStorage.setItem("sp_chk",JSON.stringify(state.chk))}catch(x){}render()}
+ if(c.dataset.q){state.qa[c.dataset.q]=c.checked;var y=window.scrollY;render();window.scrollTo(0,y)}});
+}
+var started=false;
+return {mount:function(r){ROOT=r;state.topic=null;attach();render();if(!started){started=true;loadSaved();render();checkUpdate()}}};
+})();
+var US=(function(){var ROOT=null,D={
+ "version": 5,
+ "updated": "2026-12-03",
+ "telecom": [
+  {
+   "name": "سوداني",
+   "icon": "phone",
+   "items": [
+    {
+     "title": "معرفة الرصيد",
+     "code": "*222#",
+     "note": "",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "تحويل رصيد لشريحة تانية",
+     "code": "*303*المبلغ*الرقم*0000#",
+     "note": "اكتب المبلغ والرقم المستقبل مكان الكلمتين",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "معرفة باقي البيانات",
+     "code": "*4*0#",
+     "note": "",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "اتصال من غير رصيد (على حساب التاني)",
+     "code": "*0*الرقم#",
+     "note": "تكلفة المكالمة على الرقم المستقبل",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "تفعيل العروض",
+     "code": "*6#",
+     "note": "",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "تحويل من دفع آجل لدفع مقدم",
+     "code": "*444#",
+     "note": "",
+     "src": "sudani-faq"
+    },
+    {
+     "title": "باقة ريح بالك يوم",
+     "code": "*1#",
+     "note": "50 دقيقة داخل الشبكة + إنترنت، صالحة يوم واحد، 2,000 ج",
+     "src": "sudani-packs"
+    },
+    {
+     "title": "باقة ريح بالك أسبوع",
+     "code": "*5#",
+     "note": "500 دقيقة داخل الشبكة، صالحة أسبوع، 14,200 ج",
+     "src": "sudani-packs"
+    },
+    {
+     "title": "باقة ريح بالك شهر",
+     "code": "*50#",
+     "note": "1500 دقيقة داخل الشبكة، صالحة 30 يوم، 50,000 ج",
+     "src": "sudani-packs"
+    },
+    {
+     "title": "باقة ريح بالك Max",
+     "code": "*55#",
+     "note": "1000 دقيقة داخل الشبكة، صالحة 30 يوم",
+     "src": "sudani-packs"
+    },
+    {
+     "title": "باقة أحلى يوم",
+     "code": "*60#",
+     "note": "300 ميجا إنترنت + 100 دقيقة داخل الشبكة، صالحة يوم واحد",
+     "src": "sudani-packs"
+    }
+   ],
+   "contact": "خدمة العملاء: ‎+249120120120‎ — info@sudani.sd"
+  },
+  {
+   "name": "زين",
+   "icon": "phone",
+   "items": [
+    {
+     "title": "معرفة الرصيد وتحويل الرصيد (Me2U)",
+     "code": "*888#",
+     "note": "من قائمة *888#: معرفة رصيدك ومشاركته مع أحبائك عبر خدمة تحويل الرصيد",
+     "src": "zain-zbot"
+    },
+    {
+     "title": "قائمة الخدمة الذاتية (ZBot)",
+     "code": "*123#",
+     "note": "تغيير الرقم السري، الاشتراك وإلغاء الخدمات الإضافية، معرفة الخدمات الحالية",
+     "src": "zain-zbot"
+    }
+   ],
+   "contact": "خدمة العملاء: 123 من أي رقم زين — ‎+249912300000‎ من كل الشبكات"
+  },
+  {
+   "name": "MTN",
+   "icon": "phone",
+   "items": [],
+   "contact": "خدمة العملاء: 0921111111 — customercare@mtn.sd",
+   "note": "الموقع الرسمي لـMTN السودان ما بينشر أكواد USSD (صفحة الأسئلة عندهم \"قريباً\"). استخدم تطبيق MyMTN أو اتصل بخدمة العملاء. ما بنضيف أكواد من مواقع خارجية قبل ما نتأكد منها من مصدر رسمي."
+  }
+ ],
+ "banks": [
+  {
+   "name": "بنك الخرطوم",
+   "icon": "bank",
+   "ussd": "*1913#",
+   "items": [
+    {
+     "title": "التحويل لحساب تاني في بنك الخرطوم",
+     "code": "*1913#",
+     "note": "بالجنيه السوداني فقط، من القائمة بعد التسجيل",
+     "src": "bok-ussd"
+    },
+    {
+     "title": "الاستعلام عن الرصيد",
+     "code": "*1913#",
+     "note": "من القائمة بعد التسجيل",
+     "src": "bok-ussd"
+    },
+    {
+     "title": "آخر 5 معاملات",
+     "code": "*1913#",
+     "note": "من القائمة بعد التسجيل",
+     "src": "bok-ussd"
+    },
+    {
+     "title": "تحديث سؤال الأمان",
+     "code": "*1913#",
+     "note": "من القائمة: 4 (الإعدادات) ثم 3",
+     "src": "bok-ussd"
+    },
+    {
+     "title": "تعطيل الخدمة",
+     "code": "*1913#",
+     "note": "من القائمة: 4 (الإعدادات) ثم 4",
+     "src": "bok-ussd"
+    },
+    {
+     "title": "إطلاق الخدمة وتغطية الشبكات",
+     "code": "*1913#",
+     "note": "بيان البنك: أول بنك سوداني يتيح التحويل بدون إنترنت؛ الرمز 1913 على سنة تأسيس البنك",
+     "src": "bok-news"
+    }
+   ],
+   "how": "التسجيل لمرة واحدة: اطلب *1913# من الرقم المسجل في البنك، أدخل رقم CIF، ثم رقم الهوية الوطنية وتاريخ الميلاد، وافق على الشروط، واختار رقم سري (MPIN) وسؤال أمان. الخدمة للأفراد السودانيين، بتشتغل من جهاز واحد مسجل، وما محتاجة إنترنت ولا هاتف ذكي.",
+   "contact": "خدمة العملاء: 1913 — ‎+249187040600‎ — info@bok.sd",
+   "note": "حسب بيان البنك: المرحلة الأولى من الخدمة شغالة مع مشتركي MTN، والتوسعة لمشتركي زين وسوداني جارية."
+  },
+  {
+   "name": "بنك فيصل الإسلامي",
+   "icon": "bank",
+   "items": [],
+   "note": "ما في كود USSD منشور في موقع البنك الرسمي. قنواته الإلكترونية: البنك الإلكتروني (ebank.fib-sd.com)، تطبيق فوري، كويك باي، وفتح الحساب أونلاين من موقع البنك.",
+   "contact": "الكول سنتر: 6161 — info@fib-sd.com"
+  }
+ ],
+ "guides": [
+  {
+   "title": "لو الإنترنت ضعيف أو مقطوع",
+   "steps": [
+    "عميل بنك الخرطوم: اطلب *1913# وسجّل مرة واحدة، وبعدها حوّل واسأل عن رصيدك بدون إنترنت.",
+    "سوداني: كل الأكواد فوق بتشتغل بدون إنترنت (رصيد، تحويل، باقات).",
+    "زين: *888# للرصيد و*123# لإدارة خدماتك.",
+    "بطاقة الصراف (ATM) بتفضل شغالة لما التطبيقات واقفة."
+   ],
+   "src": "status-sd"
+  },
+  {
+   "title": "حوّلت رصيد سوداني لرقم غلط",
+   "steps": [
+    "الاسترجاع ممكن بس لو المبلغ لسه موجود والرقم التاني ما استخدمو خلال 48 ساعة.",
+    "للمبالغ الأقل من 1000 ج: أحضر إقرار مشفوع باليمين من المحكمة أو محامي أو بلاغ من النيابة وسلّمو لأقرب مركز رعاية عملاء سوداني.",
+    "للمبالغ الأكبر أو أي تفاصيل زيادة: راجع مركز رعاية عملاء سوداني مباشرة."
+   ],
+   "src": "sudani-faq"
+  },
+  {
+   "title": "فتح حساب بنكي أونلاين",
+   "steps": [
+    "بنك فيصل الإسلامي عندو خدمة \"فتح الحساب أونلاين\" رسمية من موقع البنك: fib-sd.com/ar/services",
+    "تطبيقات البنوك زي بنكك بتتيح فتح حساب إلكتروني (حسب دليل status.sd، مصدر خارجي).",
+    "جهّز الهوية الوطنية ورقم هاتف باسمك."
+   ],
+   "src": "fib-services"
+  },
+  {
+   "title": "تحويل بنكي فاشل أو متأخر",
+   "steps": [
+    "احتفظ بإشعار العملية (سكرين شوت أو رسالة).",
+    "راجع اسم المستفيد ورقم حسابو قبل أي محاولة تانية.",
+    "اتصل بالبنك فوراً: بنك الخرطوم 1913، بنك فيصل 6161."
+   ],
+   "src": "status-sd"
+  },
+  {
+   "title": "قاعدة أمان واحدة",
+   "steps": [
+    "ما تشارك رمز التحقق (OTP) ولا الرقم السري (MPIN) مع أي زول، مهما قال.",
+    "موظف البنك الرسمي ما بطلب الرموز دي إطلاقاً."
+   ],
+   "src": "status-sd"
+  }
+ ],
+ "sources": {
+  "sudani-faq": {
+   "label": "سوداني — الأسئلة المكررة",
+   "url": "https://sudani.sd/%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D8%B1%D8%A9/",
+   "date": "اطلعنا عليه 3 ديسمبر 2026"
+  },
+  "sudani-packs": {
+   "label": "سوداني — باقات الدفع المقدم",
+   "url": "https://sudani.sd/prepaid-packages/",
+   "date": "اطلعنا عليه 3 ديسمبر 2026"
+  },
+  "zain-topup": {
+   "label": "زين السودان — شحن الرصيد",
+   "url": "https://www.sd.zain.com/ar/top-up",
+   "date": "اطلعنا عليه 30 نوفمبر 2026"
+  },
+  "zain-zbot": {
+   "label": "زين السودان — قنوات الخدمة الذاتية",
+   "url": "https://www.sd.zain.com/ar/self-servicse-channels",
+   "date": "اطلعنا عليه 3 ديسمبر 2026"
+  },
+  "bok-ussd": {
+   "label": "بنك الخرطوم — صفحة خدمة USSD على نطاق البنك الرسمي",
+   "url": "https://uat-sudan.bankofkhartoum.com/ar/page/ussd",
+   "date": "اطلعنا عليه 3 ديسمبر 2026"
+  },
+  "fib-services": {
+   "label": "بنك فيصل الإسلامي — الخدمات",
+   "url": "https://fib-sd.com/ar/services",
+   "date": "اطلعنا عليه 3 ديسمبر 2026"
+  },
+  "status-sd": {
+   "label": "status.sd — دليل تطبيقات البنوك السودانية (مصدر خارجي)",
+   "url": "https://status.sd/blog/sudanese-banking-apps-guide-alternatives",
+   "date": "أكتوبر 2026"
+  },
+  "bok-news": {
+   "label": "النيلين — بيان بنك الخرطوم عن إطلاق USSD",
+   "url": "https://www.alnilin.com/13460761.htm",
+   "date": "مارس 2026"
+  }
+ }
+}
+,cur='telecom',q='';
+var UI={phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
+bank:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6M4 9v10m16-10v10M2 19h20M8 12v5m4-5v5m4-5v5"/></svg>',
+steps:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+src:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>',
+dial:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>'};
+var TABS=[['telecom','الاتصالات','phone'],['banks','البنوك','bank'],['guides','خطوات عملية','steps'],['sources','المصادر','src']];
+function tel(c){var m=c.match(/^[\*\d]+/);return m?'tel:'+m[0].replace(/#/g,'%23'):null}
+function srcLine(k){var s=D.sources[k];return s?'<span class="us-s">المصدر: <a href="'+s.url+'" target="_blank" rel="noopener">'+s.label+'</a> · '+s.date+'</span>':''}
+function item(it){var h='<div class="item"><div class="tx"><b>'+it.title+'</b>';if(it.note)h+='<small>'+it.note+'</small>';var t=tel(it.code);if(t)h+='<a class="dial" href="'+t+'">'+UI.dial+' اتصل</a> ';return h+srcLine(it.src)+'</div><span class="code">'+it.code+'</span></div>'}
+function cardFor(op){var h='<div class="card"><h2>'+(UI[op.icon]||UI.phone)+' '+op.name+'</h2>';if(op.note)h+='<div class="note">'+op.note+'</div>';op.items.forEach(function(i){h+=item(i)});if(op.how)h+='<div class="how">'+op.how+'</div>';if(op.contact)h+='<div class="contact">'+op.contact+'</div>';return h+'</div>'}
+function m(s){return !q||s.indexOf(q)>=0}
+function ops(list){var h='';list.forEach(function(op){var its=q?op.items.filter(function(i){return m(i.title+i.code+(i.note||'')+(op.how||''))}):op.items;if(q&&!its.length&&!m(op.name+(op.note||'')+(op.contact||'')+(op.how||'')))return;h+=cardFor(Object.assign({},op,{items:its}))});return h}
+function body(){var h='';if(cur==='telecom')h=ops(D.telecom);else if(cur==='banks')h=ops(D.banks);else if(cur==='guides'){D.guides.forEach(function(g){if(q&&!m(g.title+g.steps.join(' ')))return;h+='<div class="card"><h2>'+UI.steps+' '+g.title+'</h2><ol class="steps">'+g.steps.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol>'+srcLine(g.src)+'</div>'})}
+else Object.keys(D.sources).forEach(function(k){var s=D.sources[k];if(q&&!m(s.label+s.url))return;h+='<div class="card"><h2>'+UI.src+' '+s.label+'</h2><a class="urlx" href="'+s.url+'" target="_blank" rel="noopener">'+s.url+'</a><small>'+s.date+'</small></div>'});
+return h||'<div class="card">ما في نتائج لبحثك.</div>'}
+function render(){if(!ROOT||!ROOT.isConnected)return;var y=ROOT.querySelector('input');var had=y&&document.activeElement===y;
+ROOT.innerHTML='<div class="seg" id="ust">'+TABS.map(function(t){return '<button class="chip" data-u="'+t[0]+'" aria-pressed="'+(t[0]===cur)+'">'+UI[t[2]].replace('<svg','<svg width="18" height="18" style="display:inline;vertical-align:-3px"')+' '+t[1]+'</button>'}).join('')+'</div><input type="search" id="usq" placeholder="ابحث في الأكواد" value="'+q.replace(/"/g,'&quot;')+'"><div id="usb">'+body()+'</div><div class="hint" style="margin-top:10px">آخر تحديث للمحتوى: '+D.updated+' · نسخة '+D.version+'</div>';
+ROOT.querySelectorAll('[data-u]').forEach(function(b){b.onclick=function(){cur=b.dataset.u;render()}});
+var i=ROOT.querySelector('#usq');i.oninput=function(){q=i.value.trim();ROOT.querySelector('#usb').innerHTML=body()};if(had)i.focus()}
+function check(){if(!window.fetch||!/^http/.test(location.protocol))return;try{var s=JSON.parse(localStorage.getItem('ussd-data')||'null');if(s&&s.version>D.version)D=s}catch(e){}
+fetch('https://ahmedsayed-sd-prices.github.io/ussd/data.json?ts='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(f){if(f&&f.version>D.version){D=f;try{localStorage.setItem('ussd-data',JSON.stringify(f))}catch(e){}render()}}).catch(function(){})}
+var st=false;
+return {mount:function(r){ROOT=r;render();if(!st){st=true;try{var s=JSON.parse(localStorage.getItem('ussd-data')||'null');if(s&&s.version>D.version){D=s;render()}}catch(e){}check()}}};
+})();
+
+function ussd(){$('main').innerHTML='<div class="us" id="usr"></div>';US.mount($('usr'))}
+function safe(){$('main').innerHTML='<div class="sf" id="sfr"></div>';SF.mount($('sfr'))}
 function render(){
   topbar();bar();$('main').style.padding='';
-  ({home,saved,about,detail,ussd:embed,safe:embed})[S.page]();
+  ({home,saved,about,detail,ussd,safe})[S.page]();
   const b=$('back');if(b)b.onclick=()=>{S.page='home';S.sid=null;render();scrollTo(0,0)};
   const sv=$('sv');if(sv)sv.onclick=()=>{store.saved[S.sid]=!store.saved[S.sid];persist();render()};
 }
