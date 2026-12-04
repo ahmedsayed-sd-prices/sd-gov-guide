@@ -248,7 +248,7 @@ function about(){
 }
 
 let SHOTS=null,shotsTried=false;
-function loadShots(){if(shotsTried)return;shotsTried=true;if(!window.fetch||!/^http/.test(location.protocol))return;fetch('shots.json?v='+encodeURIComponent(D.version)).then(r=>r.ok?r.json():null).then(j=>{if(j){SHOTS=j;if(S.page==='detail')detail()}}).catch(()=>{shotsTried=false})}
+function loadShots(){if(shotsTried)return;shotsTried=true;if(!window.fetch||!/^http/.test(location.protocol))return;Promise.all(['shots.json','shots2.json'].map(f=>fetch(f+'?v='+encodeURIComponent(D.version)).then(r=>r.ok?r.json():null).catch(()=>null))).then(a=>{const j={};a.forEach(x=>{if(x)Object.assign(j,x)});if(Object.keys(j).length){SHOTS=j;if(S.page==='detail')detail()}else shotsTried=false})}
 function siteBlock(sid,oid){
   const L=(D.sites||[]).filter(x=>x.at.some(a=>a[0]===sid&&a[1]===oid));if(!L.length)return '';loadShots();
   const st={verified:['o','موقع حكومي موثّق'],unverified:['n','غير مؤكد'],down:['n','الموقع لا يعمل']};
