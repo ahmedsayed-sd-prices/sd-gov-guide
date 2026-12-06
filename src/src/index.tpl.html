@@ -227,7 +227,7 @@ function home(){
    `<h2>${q?'نتائج البحث':'ماذا تريد أن تنجز؟'}</h2>`+(L.length?`<div class="grid">${L.map(tile).join('')}</div>`:'<div class="empty">ما في خدمة بهذا الاسم.</div>')+
    `<p class="hint" style="margin-top:16px">"مؤقت" يعني أن بعض الخطوات مأخوذة من خبر صحفي وليس من صفحة رسمية.</p>`;
   const qi=$('q');if(qi)qi.oninput=e=>{S.q=e.target.value;const p=e.target.selectionStart;home();const n=$('q');n.focus();try{n.setSelectionRange(p,p)}catch(_){}};
-  if(!q)$('main').insertAdjacentHTML('beforeend',`<h2>أدوات إضافية</h2><div class="grid"><button class="tile" data-e="ussd"><span class="dot o">رسمي</span><span class="ico">${svg('phone',26)}</span><b>أكواد USSD والبنوك</b><small>أرصدة، تحويلات، وأكواد من صفحات رسمية</small></button><button class="tile" data-e="safe"><span class="dot o">مصادر</span><span class="ico">${svg('shield',26)}</span><b>حماية القروش</b><small>الاحتيال في تطبيقات البنوك والمحافظ</small></button><button class="tile" data-e="travel"><span class="dot n">تعرفة معلنة</span><span class="ico">${svg('bus',26)}</span><b>السفر بين المدن</b><small>أسعار البصات والمحطات بتواريخها</small></button></div>`);
+  if(!q)$('main').insertAdjacentHTML('beforeend',`<h2>أدوات إضافية</h2><div class="grid"><button class="tile" data-e="ussd"><span class="dot o">رسمي</span><span class="ico">${svg('phone',26)}</span><b>أكواد USSD والبنوك</b><small>أرصدة، تحويلات، وأكواد من صفحات رسمية</small></button><button class="tile" data-e="safe"><span class="dot o">مصادر</span><span class="ico">${svg('shield',26)}</span><b>حماية القروش</b><small>الاحتيال في تطبيقات البنوك والمحافظ</small></button><button class="tile" data-e="travel"><span class="dot n">أسعار مسجّلة</span><span class="ico">${svg('bus',26)}</span><b>السفر بين المدن</b><small>أسعار البصات والمحطات بتواريخها</small></button></div>`);
   $('main').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{S.page=b.dataset.e;render();scrollTo(0,0)});
   $('main').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{S.page='detail';S.sid=b.dataset.s;S.o=0;S.c=0;S.tab='place';render();scrollTo(0,0)});
 }
@@ -385,8 +385,8 @@ function cities(){var s={};D.routes.forEach(function(r){s[r.a]=1;s[r.b]=1});retu
 function srcs(r){return r.src.map(function(k){var s=D.sources[k];return s?'<a href="'+e(s.u)+'" target="_blank" rel="noopener">'+e(s.t)+'</a>':''}).join('<br>')}
 function opts(v){return cities().map(function(c){return '<option'+(c===v?' selected':'')+'>'+e(c)+'</option>'}).join('')}
 function price(){var o='';if(A==B)return '<div class="card">اختر مدينتين مختلفتين.</div>';var f=find(A,B);
-if(f){var r=f.r;o+='<div class="card"><small class="hint">'+e(A)+' ← '+e(B)+'</small><div class="big">'+(r.est?'≈ ':'')+fm(r.fare)+' <small>'+e(D.cur)+'</small></div>';
-o+=r.est?'<span class="badge n">تقدير</span> ':'<span class="badge o">تعرفة معلنة</span> ';o+='<span class="badge o" style="background:#eee;color:#333">بتاريخ '+e(r.date)+'</span>';
+if(f){var r=f.r;o+='<div class="card"><small class="hint">'+e(A)+' ← '+e(B)+'</small><div class="big">'+fm(r.fare)+' <small>'+e(D.cur)+'</small></div>';
+o+=r.est?'<span class="badge n">سعر بيع معروض</span> ':'<span class="badge o">تعرفة معلنة</span> ';o+='<span class="badge o" style="background:#eee;color:#333">'+(r.est?'رحلات بتاريخ ':'بتاريخ ')+e(r.date)+'</span>';
 if(f.rev)o+=' <span class="badge n">اتجاه عكسي مفترض</span>';
 if(r.listed)o+='<p class="hint">السعر المعلن قبل الزيادة: '+fm(r.listed)+' جنيه</p>';
 if(r.km)o+='<p class="hint">المسافة: '+fm(r.km)+' كم'+(r.via?'، عن طريق: '+e(r.via):'')+'</p>';
@@ -397,7 +397,7 @@ if(A!=h&&B!=h&&x&&y){o+='<div class="big">≈ '+fm(x.r.fare+y.r.fare)+' <small>'
 else o+='<p class="hint">جرب تبويب "من مدينة"، أو اسأل في الموقف.</p>';o+='</div>'}
 return o}
 function city(){var l=[];D.routes.forEach(function(r){if(r.a==C)l.push([r.b,r]);else if(r.b==C)l.push([r.a,r,1])});l.sort(function(x,y){return x[1].fare-y[1].fare});
-return '<div class="card"><h2>من/إلى '+e(C)+'</h2>'+l.map(function(z){return '<div class="fact" data-go="'+e(z[0])+'" style="cursor:pointer"><span>'+e(z[0])+(z[1].est?' (تقدير)':'')+(z[2]?' (عكسي)':'')+'</span><b>'+fm(z[1].fare)+'</b></div>'}).join('')+'</div>'}
+return '<div class="card"><h2>من/إلى '+e(C)+'</h2>'+l.map(function(z){return '<div class="fact" data-go="'+e(z[0])+'" style="cursor:pointer"><span>'+e(z[0])+(z[1].est?' (سعر بيع)':'')+(z[2]?' (عكسي)':'')+'</span><b>'+fm(z[1].fare)+'</b></div>'}).join('')+'</div>'}
 function stn(){var o='<div class="banner b-amb"><div>أماكن المواقف اتغيرت كتير في 2026. المعلومات دي من أخبار بتواريخها، وما مؤكد إنها لسه سارية. اتأكد في المكان.</div></div>';
 D.stations.forEach(function(s){var c=D.sources[s.src];o+='<div class="card"><b>'+e(s.name)+'</b><div class="hint">'+e(s.city)+' · خبر بتاريخ '+e(s.date)+'</div><p>'+e(s.txt)+'</p>'+(c?'<p class="hint"><a href="'+e(c.u)+'" target="_blank" rel="noopener">'+e(c.t)+'</a></p>':'')+'</div>'});return o}
 function inf(){var o='<div class="card"><h2>نصائح من المصادر</h2><ul>'+D.tips.map(function(t){return '<li>'+e(t)+'</li>'}).join('')+'</ul></div>';
@@ -405,7 +405,7 @@ o+='<div class="card"><h2>المصادر</h2>'+Object.keys(D.sources).map(functi
 o+='<div class="card"><h2>تحديثات بيانات السفر</h2>'+D.changes.map(function(c){return '<p class="hint" style="margin:0 0 6px">• '+e(c)+'</p>'}).join('')+'</div>';return o}
 function body(){return tab==='p'?'<div class="card"><label class="hint">من</label><select id="tra" class="trs">'+opts(A)+'</select><button class="chip" id="trw" style="margin:8px auto;display:block">⇅ بدّل</button><label class="hint">إلى</label><select id="trb" class="trs">'+opts(B)+'</select></div>'+price():tab==='c'?'<div class="card"><label class="hint">اختر المدينة</label><select id="trc" class="trs">'+opts(C)+'</select></div>'+city():tab==='s'?stn():inf()}
 function render(){if(!ROOT||!ROOT.isConnected)return;var T=[['p','السعر'],['c','من مدينة'],['s','المحطات'],['i','معلومات']];
-ROOT.innerHTML='<div class="banner b-amb"><div>الأسعار تقريبية ومن تعرفة وأخبار معلنة، مش من شركة بصات. السعر الفعلي ممكن يختلف. اتأكد في الموقف قبل ما تدفع.</div></div>'+(D.alert?'<div class="banner b-amb"><div>'+e(D.alert)+'</div></div>':'')+'<div class="hint" style="margin:4px 0 8px">آخر تحديث للبيانات: '+e(D.date)+' (نسخة '+D.version+')</div><div class="seg">'+T.map(function(t){return '<button class="chip" data-t="'+t[0]+'" aria-pressed="'+(t[0]===tab)+'">'+t[1]+'</button>'}).join('')+'</div><div id="trb2">'+body()+'</div>';
+ROOT.innerHTML='<div class="banner b-amb"><div>كل سعر هنا إما سعر بيع معروض من منصة حجز بتاريخه، أو تعرفة معلنة رسمياً بتاريخها. السعر الفعلي ممكن يختلف. اتأكد في الموقف قبل ما تدفع.</div></div>'+(D.alert?'<div class="banner b-amb"><div>'+e(D.alert)+'</div></div>':'')+'<div class="hint" style="margin:4px 0 8px">آخر تحديث للبيانات: '+e(D.date)+' (نسخة '+D.version+')</div><div class="seg">'+T.map(function(t){return '<button class="chip" data-t="'+t[0]+'" aria-pressed="'+(t[0]===tab)+'">'+t[1]+'</button>'}).join('')+'</div><div id="trb2">'+body()+'</div>';
 ROOT.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){tab=b.dataset.t;render()}});
 var a=ROOT.querySelector('#tra'),b=ROOT.querySelector('#trb'),c=ROOT.querySelector('#trc'),w=ROOT.querySelector('#trw');
 function sv(){try{localStorage.setItem('safar_a',A);localStorage.setItem('safar_b',B)}catch(x){}}
