@@ -145,6 +145,7 @@ nav#bar button[aria-current=page]{color:var(--g);font-weight:700;background:var(
 <nav id="bar" aria-label="التنقل"></nav>
 <div id="toast" role="status"></div>
 <script>
+<!-- ملاحظة: FALLBACK تحت نسخة أوفلاين للفتح الأول بدون إنترنت فقط. التطبيق بياخد الأحدث من localStorage (ggdata) وبعدها من data.json، فبقاء FALLBACK متأخر مقصود (قرار 8 ديسمبر 2026: الملف فوق 200 KB ومحرر GitHub بيرفض إدخاله). أول تعديل على الملف لسبب تاني، حدّث FALLBACK في نفس الكوميت. -->
 const FALLBACK={
  "version": "2026.12.06.2",
  "updated": "2026-12-06",
@@ -2743,4 +2744,4 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.
 loadData();
 </script>
 </body>
-  </html>
+ </html>
