@@ -204,7 +204,7 @@ async function loadData(){
 function topbar(){
   const t=$('top');let h='';
   if(S.page==='detail'){const s=D.services.find(x=>x.id===S.sid);const sv=!!store.saved[S.sid];
-    h=`<div class="row"><button class="iconbtn" id="back" aria-label="رجوع">${svg('back',22,'#fff',2.4)}</button><h1>${esc(s.title)}</h1><button class="star" id="sv" aria-pressed="${sv}" aria-label="حفظ الخدمة">${svg('star',22)}</button></div><div class="sub">آخر تحقق: ${ymd(s.verified)}</div>`;
+    h=`<div class="row"><button class="iconbtn" id="back" aria-label="رجوع">${svg('back',22,'#fff',2.4)}</button><h1>${esc(s.title)}</h1><button class="star" id="sv" aria-pressed="${sv}" aria-label="حفظ الخدمة">${svg('star',22)}</button></div><div class="sub">آخر نشر: ${ymd(D.updated)} · نسخة ${D.version} · تحقق المحتوى: ${ymd(s.verified)}</div>`;
   }else{
     const ttl={home:'دليلك الحكومي',saved:'خدماتي',about:'عن الدليل',ussd:'أكواد USSD والبنوك',safe:'حماية القروش',travel:'السفر بين المدن'}[S.page];
     h=`<div class="row"><h1>${ttl}</h1><span class="pill ${online()?'':'off'}"><i></i>${online()?'متصل':'بدون نت'}</span></div><div class="sub">محتوى محدّث ${ymd(D.updated)}</div>`;
