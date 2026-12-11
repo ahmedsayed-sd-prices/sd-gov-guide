@@ -357,9 +357,9 @@ steps:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="
 src:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>',
 dial:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>'};
 var TABS=[['telecom','الاتصالات','phone'],['banks','البنوك','bank'],['guides','خطوات عملية','steps'],['sources','المصادر','src']];
-function tel(c){var m=c.match(/^[\*\d]+/);return m?'tel:'+m[0].replace(/#/g,'%23'):null}
+function tel(c){return typeof c==='string'&&/^\*[0-9]+(?:\*[0-9]+)*#(?![\s\S])/.test(c)?'tel:'+c.replace('#','%23'):null}
 function srcLine(k){var s=D.sources[k];return s?'<span class="us-s">المصدر: <a href="'+s.url+'" target="_blank" rel="noopener">'+s.label+'</a> · '+s.date+'</span>':''}
-function item(it){var h='<div class="item"><div class="tx"><b>'+it.title+'</b>';if(it.note)h+='<small>'+it.note+'</small>';var t=tel(it.code);if(t)h+='<a class="dial" href="'+t+'">'+UI.dial+' اتصل</a> ';return h+srcLine(it.src)+'</div><span class="code">'+it.code+'</span></div>'}
+function item(it){var h='<div class="item"><div class="tx"><b>'+it.title+'</b>';if(it.note)h+='<small>'+it.note+'</small>';var t=tel(it.code);if(t)h+='<a class="dial" href="'+t+'">'+UI.dial+' اتصل</a> ';var shown=it.code.split(/([\u0600-\u06ff]+)/).map(function(part,i){return i%2?'<bdi dir="rtl">'+part+'</bdi>':part}).join('');return h+srcLine(it.src)+'</div><span dir="ltr" class="code">'+shown+'</span></div>'}
 function cardFor(op){var h='<div class="card"><h2>'+(UI[op.icon]||UI.phone)+' '+op.name+'</h2>';if(op.note)h+='<div class="note">'+op.note+'</div>';op.items.forEach(function(i){h+=item(i)});if(op.how)h+='<div class="how">'+op.how+'</div>';if(op.contact)h+='<div class="contact">'+op.contact+'</div>';return h+'</div>'}
 function m(s){return !q||s.indexOf(q)>=0}
 function ops(list){var h='';list.forEach(function(op){var its=q?op.items.filter(function(i){return m(i.title+i.code+(i.note||'')+(op.how||''))}):op.items;if(q&&!its.length&&!m(op.name+(op.note||'')+(op.contact||'')+(op.how||'')))return;h+=cardFor(Object.assign({},op,{items:its}))});return h}
