@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated": "2026-12-03",
+ "version": 7,
+ "updated": "2026-12-11",
  "telecom": [
   {
    "name": "سوداني",
@@ -37,7 +37,7 @@
      "src": "sudani-faq"
     },
     {
-     "title": "تحويل من دفع آجل لدفع مقدم",
+     "title": "تفعيل باقات إضافية للدفع الآجل",
      "code": "*444#",
      "note": "",
      "src": "sudani-faq"
@@ -208,12 +208,12 @@
   "sudani-faq": {
    "label": "سوداني — الأسئلة المكررة",
    "url": "https://sudani.sd/%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D8%B1%D8%A9/",
-   "date": "اطلعنا عليه 3 ديسمبر 2026"
+   "date": "اطلعنا عليه 11 ديسمبر 2026"
   },
   "sudani-packs": {
    "label": "سوداني — باقات الدفع المقدم",
    "url": "https://sudani.sd/prepaid-packages/",
-   "date": "اطلعنا عليه 3 ديسمبر 2026"
+   "date": "اطلعنا عليه 10 ديسمبر 2026"
   },
   "zain-topup": {
    "label": "زين السودان — شحن الرصيد",
@@ -223,17 +223,17 @@
   "zain-zbot": {
    "label": "زين السودان — قنوات الخدمة الذاتية",
    "url": "https://www.sd.zain.com/ar/self-servicse-channels",
-   "date": "اطلعنا عليه 3 ديسمبر 2026"
+   "date": "اطلعنا عليه 10 ديسمبر 2026"
   },
   "bok-ussd": {
    "label": "بنك الخرطوم — صفحة خدمة USSD على نطاق البنك الرسمي",
    "url": "https://uat-sudan.bankofkhartoum.com/ar/page/ussd",
-   "date": "اطلعنا عليه 3 ديسمبر 2026"
+   "date": "اطلعنا عليه 10 ديسمبر 2026"
   },
   "fib-services": {
    "label": "بنك فيصل الإسلامي — الخدمات",
    "url": "https://fib-sd.com/ar/services",
-   "date": "اطلعنا عليه 3 ديسمبر 2026"
+   "date": "اطلعنا عليه 10 ديسمبر 2026"
   },
   "status-sd": {
    "label": "status.sd — دليل تطبيقات البنوك السودانية (مصدر خارجي)",
