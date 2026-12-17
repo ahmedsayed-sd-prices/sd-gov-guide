@@ -246,7 +246,7 @@ function about(){
    `<button class="chip" id="chk" style="width:100%;margin:4px 0;display:flex;gap:8px;justify-content:center;align-items:center">${svg('refresh',20)} افحص التحديثات الآن</button>`+
    `<h2>كيف يتحدث؟</h2><div class="card"><p style="margin:0">المحتوى يُجلب من الإنترنت كل ما تفتح التطبيق، ويتحفظ في التلفون لتشتغل بدون نت. عند وجود نسخة أحدث بيظهر تنبيه. تحديث التطبيق نفسه (الشكل والأيقونة) يحتاج تثبيت ملف APK جديد بموافقتك.</p></div>`+
    `<h2>نطاق الدليل</h2><div class="card"><p style="margin:0">دليل معلومات فقط. ما ينفّذ معاملات ولا يطلب مستندات أو أرقام حسابات. المصادر مذكورة مع تاريخها، والمعلومات المأخوذة من أخبار معلّمة "مؤقت". لو تعارضت الصفحات الرسمية نعرض التعارض بدل ما نختار رقماً.</p></div>`+
-   `<h2>تحديثات المحتوى</h2><div class="card">${(D.changelog||[]).map(c=>`<p style="margin:0 0 6px">• ${esc(c)}</p>`).join('')}</div>`;
+   `<h2>تحديثات المحتوى</h2><div class="card" id="release-notes">${(D.changelog||[]).slice(0,3).map(c=>`<p>• ${esc(c)}</p>`).join('')}${(D.changelog||[]).length>3?`<details><summary>تحديثات أقدم (${D.changelog.length-3})</summary>${D.changelog.slice(3).map(c=>`<p>• ${esc(c)}</p>`).join('')}</details>`:''}</div>`;
   $('chk').onclick=async()=>{toast('جاري الفحص...');const v=D.version;await loadData();toast(D.version!==v?'تم التحديث':'أنت على آخر نسخة')};
 }
 
